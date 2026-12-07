@@ -1,0 +1,47 @@
+Lingo Grove / 林间英语 — public static edition
+
+课程、文章、对话、例句和练习是本站原创配套，不是出版社原书全文或高考真题。
+三册目录共有16单元、640个高中小题；教材单元词表有1258个社区整理词/短语条目，
+尚未与实际课本逐词核对，不代表官方完整词表或出版社授权材料。
+
+ECDICT dictionary data
+Source: https://github.com/skywind3000/ECDICT
+Snapshot: 39cfb9672c0906b63569e0453c2e6abfb9ab182a
+License: MIT; full notice is retained in LICENSE-ECDICT.txt and the HTML comment.
+The source definitions and pronunciation marks are retained where available;
+missing definitions or pronunciation are not invented.
+
+Community textbook spelling and unit facts
+Source: https://github.com/cyforkk/pep-english-words
+Snapshot: 5eb4e643c7bebe504317ecb133eaa182252d40bd
+Retained facts: spelling, source order, book and unit only. Upstream definitions
+and phonetics were discarded. Two unit-boundary corrections are already part
+of the local snapshot. The upstream software license is retained below; it
+must not be interpreted as publisher authorization or an accuracy audit.
+
+The source details above are copied from the project's existing local source
+manifests; this packaging step did not fetch or re-verify upstream repositories.
+
+Upstream software license (verbatim):
+
+MIT License
+
+Copyright (c) 2026 pep2019-english-words contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
